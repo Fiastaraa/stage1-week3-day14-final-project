@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fiastara Arthanev | Portfolio</title>
+    <meta name="description" content="Passionate Software Engineer | Problem Solver | User-Centric Design Enthusiast">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container header-inner">
+            <img src="src/logo-removebg.png" alt="Fiastara" style="height: 40px;">
+            
+            <nav class="nav">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#experience">Experience</a>
+                <a href="#education">Education</a>
+            </nav>
+            
+            <div class="header-actions">
+                <button class="btn-icon theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="btn-icon menu-toggle" id="menuToggle" aria-label="Toggle menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+        
+        <!-- Mobile Navigation -->
+        <nav class="nav-mobile" id="navMobile">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#experience">Experience</a>
+            <a href="#education">Education</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="container">
+                <div class="hero-grid">
+                    <div class="hero-content">
+                        <p class="greeting reveal">Hello, I'm</p>
+                        <h1 class="hero-name reveal">Fiastara Seikha Arthanev</h1>
+                        <p class="subtitle reveal">Passionate Software Engineer | User-Centric Design Enthusiast</p>
+                        <p class="lead reveal">Experienced in administrative data entry, UI/UX design, and Android development with a history of working in the internet industry.</p>
+                        
+                        <div class="hero-ctas reveal">
+                            <a href="src/CV-fiastara.pdf" class="btn btn-primary" download>
+                                <i class="fas fa-download"></i> Download CV
+                            </a>
+                            <a href="#contact" class="btn btn-outline">
+                                <i class="fas fa-envelope"></i> Contact Me
+                            </a>
+                        </div>
+                        
+                        <ul class="quick-info reveal">
+                            <li><i class="fas fa-map-marker-alt"></i> Indonesia</li>
+                            <li><i class="fas fa-envelope"></i> fiastara@gmail.com</li>
+                            <li><i class="fab fa-linkedin"></i> https://www.linkedin.com/in/fiastara-arthanev/</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="hero-card reveal">
+                        <div class="profile-card">
+                            <div class="avatar">
+                                <img src="src/fiastara.jpg" alt="Fiastara Arthanev" onerror="this.style.display='none'; this.parentElement.innerHTML='FA';">
+                            </div>
+                            <h3>Fiastara Arthanev</h3>
+                            <p class="muted">Software Engineer</p>
+                            
+                            <div class="contact-row">
+                                <a href="#" class="icon-btn" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                                <a href="#" class="icon-btn" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                                <a href="#" class="icon-btn" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section about-section">
+            <div class="container">
+                <h2 class="section-title reveal">About Me</h2>
+                <div class="about-content reveal">
+                    <p class="lead">
+                        I'm a passionate Software Engineer with expertise in <strong>UI/UX design</strong>, <strong>Android development</strong>, and <strong>Cloud technologies</strong>. With a strong background from IBM Academy's Hybrid Cloud and AI program, I bridge the gap between beautiful design and robust technical implementation.
+                    </p>
+                    <p class="lead">
+                        My journey includes working with various organizations, from startups to established tech companies, where I've developed applications, designed user interfaces, and created cloud-native solutions. I thrive on solving complex problems and delivering user-centric products.
+                    </p>
+                    <div class="about-highlights">
+                        <div class="highlight-item">
+                            <i class="fas fa-code"></i>
+                            <span>Clean Code</span>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fas fa-palette"></i>
+                            <span>UI/UX Design</span>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fas fa-cloud"></i>
+                            <span>Cloud Development</span>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fab fa-android"></i>
+                            <span>Android Apps</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section skills-section">
+            <div class="container">
+                <h2 class="section-title reveal">Technical Skills</h2>
+                <p class="section-subtitle reveal">Technologies and tools I work with</p>
+                
+                <div class="skills-grid reveal">
+                    <span class="skill"><i class="fab fa-html5"></i> HTML</span>
+                    <span class="skill"><i class="fab fa-css3-alt"></i> CSS</span>
+                    <span class="skill"><i class="fab fa-js"></i> JavaScript</span>
+                    <span class="skill"><i class="fab fa-android"></i> Android Studio</span>
+                    <span class="skill"><i class="fab fa-java"></i> Java</span>
+                    <span class="skill"><i class="fab fa-python"></i> Python</span>
+                    <span class="skill"><i class="fas fa-database"></i> SQL</span>
+                    <span class="skill"><i class="fab fa-figma"></i> Figma</span>
+                    <span class="skill"><i class="fab fa-microsoft"></i> Microsoft Office</span>
+                    <span class="skill"><i class="fab fa-react"></i> React</span>
+                    <span class="skill"><i class="fab fa-node-js"></i> Node.js</span>
+                    <span class="skill"><i class="fab fa-git-alt"></i> Git</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="section experience-section">
+            <div class="container">
+                <h2 class="section-title reveal">Work Experience</h2>
+                <p class="section-subtitle reveal">My professional journey</p>
+                
+                <div class="cards-grid">
+                    <!-- IBM Academy -->
+                    <article class="card reveal">
+                        <div class="card-header">
+                            <div class="card-icon">
+                                <i class="fab fa-ibm"></i>
+                            </div>
+                            <div class="card-title-group">
+                                <h3>IBM Academy Hybrid Cloud and AI</h3>
+                                <p class="company">Infinite Learning Indonesia</p>
+                            </div>
+                        </div>
+                        <span class="badge badge-contract">Contract</span>
+                        <p class="period"><i class="far fa-calendar"></i> Aug 2023 - Jan 2024</p>
+                        <ul class="card-content">
+                            <li>Cloud Technology Capabilities & Delivery Models (IaaS, SaaS, PaaS)</li>
+                            <li>Digital Transformation Strategy</li>
+                            <li>Cloud Native Architecture Concepts</li>
+                            <li>Lab Simulation using Red Hat OpenShift Automation Tools</li>
+                        </ul>
+                    </article>
+
+                    <!-- Humanity First International -->
+                    <article class="card reveal">
+                        <div class="card-header">
+                            <div class="card-icon">
+                                <i class="fas fa-globe"></i>
+                            </div>
+                            <div class="card-title-group">
+                                <h3>Web User Interface Developer</h3>
+                                <p class="company">Humanity First International</p>
+                            </div>
+                        </div>
+                        <span class="badge badge-internship">Internship</span>
+                        <p class="period"><i class="far fa-calendar"></i> Mar 2023 - Jan 2024</p>
+                        <ul class="card-content">
+                            <li>Designing web interfaces and navigation</li>
+                            <li>Building databases and Creating APIs</li>
+                            <li>Testing websites and Designing website logic</li>
+                            <li>Fixing website security issues</li>
+                        </ul>
+                    </article>
+
+                    <!-- Nongsa SEZ -->
+                    <article class="card reveal">
+                        <div class="card-header">
+                            <div class="card-icon">
+                                <i class="fas fa-mobile-alt"></i>
+                            </div>
+                            <div class="card-title-group">
+                                <h3>Mobile Application & Cloud Development</h3>
+                                <p class="company">Nongsa Special Economic Zone</p>
+                            </div>
+                        </div>
+                        <span class="badge badge-internship">Internship</span>
+                        <p class="period"><i class="far fa-calendar"></i> Mar 2022 - Aug 2022</p>
+                        <ul class="card-content">
+                            <li>Developing application interfaces</li>
+                            <li>Maintaining and making periodic changes</li>
+                            <li>Understanding client needs</li>
+                            <li>Conducting functionality testing and fixing bugs</li>
+                        </ul>
+                    </article>
+
+                    <!-- NowMe Indonesia -->
+                    <article class="card reveal">
+                        <div class="card-header">
+                            <div class="card-icon">
+                                <i class="fas fa-shopping-cart"></i>
+                            </div>
+                            <div class="card-title-group">
+                                <h3>Marketplace Administrator</h3>
+                                <p class="company">NowMe Indonesia</p>
+                            </div>
+                        </div>
+                        <span class="badge badge-fulltime">Full-time</span>
+                        <p class="period"><i class="far fa-calendar"></i> Feb 2021 - Jul 2021</p>
+                        <ul class="card-content">
+                            <li>Operating online stores on various platforms</li>
+                            <li>Managing and optimizing online marketplaces</li>
+                            <li>Creating promotional and discount strategies</li>
+                            <li>Designing CRUD dashboard systems</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="section education-section">
+            <div class="container">
+                <h2 class="section-title reveal">Education</h2>
+                <p class="section-subtitle reveal">Academic background</p>
+                
+                <div class="education-container">
+                    <article class="education-card reveal">
+                        <div class="education-icon">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <div class="education-details">
+                            <h3>Mercu Buana University</h3>
+                            <p class="degree">Bachelor's Degree (S1) in Computer Science</p>
+                            <p class="period"><i class="far fa-calendar"></i> 2019 - 2024</p>
+                            <div class="gpa">
+                                <span class="gpa-label">GPA</span>
+                                <span class="gpa-value">3.6/4.0</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Certifications -->
+                    <div class="certifications reveal">
+                        <h3><i class="fas fa-certificate"></i> Licenses & Certifications</h3>
+                        <div class="cert-grid">
+                            <div class="cert-item">
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <strong>Learning the Basics of Web Programming</strong>
+                                    <p class="muted">Dicoding Indonesia • November 2023</p>
+                                </div>
+                            </div>
+                            <div class="cert-item">
+                                <i class="fas fa-check-circle"></i>
+                                <div>
+                                    <strong>Building AI Solutions Using Advanced Algorithms and Open Source Frameworks</strong>
+                                    <p class="muted">IBM • September 2023</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section contact-section">
+            <div class="container">
+                <h2 class="section-title reveal">Get In Touch</h2>
+                <p class="section-subtitle reveal">Feel free to reach out for collaborations or just a friendly hello</p>
+                
+                <div class="contact-actions reveal">
+                    <a href="mailto:fiastara@gmail.com" class="btn btn-primary">
+                        <i class="fas fa-envelope"></i> Email Me
+                    </a>
+                    <a href="#" class="btn btn-outline">
+                        <i class="fab fa-linkedin"></i> LinkedIn
+                    </a>
+                    <a href="#" class="btn btn-outline">
+                        <i class="fab fa-github"></i> GitHub
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>&copy; 2024 Fiastara Arthanev. All rights reserved.</p>
+            <div class="socials">
+                <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/script.js"></script>
+</body>
+</html>
