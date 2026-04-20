@@ -5,36 +5,36 @@
 /* CSS Variables - Color Palette */
 :root {
     /* User's specified colors */
-    --primary-bg: #FBE580;      /* Primary/Background */
-    --accent-1: #F96E5B;        /* Buttons/Highlights */
-    --accent-2: #9E3B3B;       /* Cards/Secondary Text */
-    --accent-3: #93BD57;       /* Success/Icons */
+    --primary-bg: #F6F4E8;      /* Background / Base */
+    --accent-1: #468432;        /* Primary button / highlights */
+    --accent-2: #5C4F4A;        /* Main text / headings */
+    --accent-3: #7D6D60;        /* Soft secondary accents */
     
     /* Derived colors for light theme */
     --bg: var(--primary-bg);
-    --text: #1a1a1a;
-    --text-muted: #4a4a4a;
+    --text: var(--accent-2);
+    --text-muted: #7D766F;
     --card-bg: #ffffff;
-    --card-border: rgba(0, 0, 0, 0.08);
-    --glass: rgba(255, 255, 255, 0.7);
-    --shadow: rgba(0, 0, 0, 0.1);
+    --card-border: rgba(92, 79, 74, 0.15);
+    --glass: rgba(246, 244, 232, 0.85);
+    --shadow: rgba(92, 79, 74, 0.08);
     
     /* Common values */
     --radius: 12px;
     --radius-lg: 16px;
-    --transition: all 0.3s ease;
+    --transition: all 0.25s ease;
     --container-max: 1100px;
 }
 
 /* Dark Theme */
 [data-theme="dark"] {
-    --bg: #1a1a1a;
-    --text: #ffffff;
-    --text-muted: rgba(255, 255, 255, 0.8);
-    --card-bg: #2d2d2d;
-    --card-border: rgba(255, 255, 255, 0.08);
-    --glass: rgba(255, 255, 255, 0.05);
-    --shadow: rgba(0, 0, 0, 0.3);
+    --bg: #5C4F4A;
+    --text: #F6F4E8;
+    --text-muted: rgba(246, 244, 232, 0.8);
+    --card-bg: #6A635E;
+    --card-border: rgba(246, 244, 232, 0.12);
+    --glass: rgba(92, 79, 74, 0.85);
+    --shadow: rgba(0, 0, 0, 0.35);
 }
 
 /* Reset & Base Styles */
@@ -141,9 +141,10 @@ ul {
     transition: var(--transition);
 }
 
-.nav a:hover {
-    color: var(--accent-1);
-    background: var(--glass);
+.nav a:hover,
+.nav a.active {
+    color: white;
+    background: var(--accent-1);
 }
 
 /* Header Actions */
@@ -278,19 +279,19 @@ ul {
 }
 
 .btn-primary:hover {
-    background: #e85a45;
+    background: #3b762d;
     transform: translateY(-2px);
-    box-shadow: 0 5px 20px rgba(249, 110, 91, 0.4);
+    box-shadow: 0 5px 20px rgba(70, 132, 50, 0.25);
 }
 
 .btn-outline {
     background: transparent;
-    border: 2px solid var(--accent-2);
-    color: var(--accent-2);
+    border: 2px solid var(--accent-1);
+    color: var(--accent-1);
 }
 
 .btn-outline:hover {
-    background: var(--accent-2);
+    background: var(--accent-1);
     color: white;
     transform: translateY(-2px);
 }
@@ -310,7 +311,7 @@ ul {
 }
 
 .quick-info i {
-    color: var(--accent-3);
+    color: var(--accent-1);
     width: 20px;
 }
 
@@ -480,7 +481,7 @@ ul {
     display: inline-flex;
     align-items: center;
     gap: 0.5rem;
-    background: var(--accent-2);
+    background: var(--accent-1);
     color: white;
     padding: 0.6rem 1rem;
     border-radius: 999px;
@@ -491,7 +492,7 @@ ul {
 
 .skill:hover {
     transform: translateY(-3px);
-    box-shadow: 0 5px 15px rgba(158, 59, 59, 0.4);
+    box-shadow: 0 5px 15px rgba(70, 132, 50, 0.25);
 }
 
 .skill i {
@@ -560,18 +561,10 @@ ul {
     margin-bottom: 0.75rem;
 }
 
-.badge-contract {
-    background: var(--accent-3);
-    color: white;
-}
-
-.badge-internship {
-    background: var(--accent-1);
-    color: white;
-}
-
+.badge-contract,
+.badge-internship,
 .badge-fulltime {
-    background: var(--accent-2);
+    background: var(--accent-1);
     color: white;
 }
 
@@ -743,7 +736,8 @@ ul {
    Footer
    ======================================== */
 .site-footer {
-    border-top: 1px solid var(--card-border);
+    background: #EFE9DF;
+    border-top: 1px solid rgba(92, 79, 74, 0.12);
     padding: 2rem 0;
     margin-top: 3rem;
 }
